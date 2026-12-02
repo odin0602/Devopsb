@@ -1,0 +1,5 @@
+guestbook/k8s/secret.yaml
+guestbook/.env
+guestbook/k8s/secret.yaml
+*.7z
+*.zip
