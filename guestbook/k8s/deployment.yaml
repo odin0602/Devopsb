@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: ghcr.io/odin0602/guestbook:여기에_7자리_해시
+          image: ghcr.io/odin0602/guestbook:latest
           ports:
             - containerPort: 5000
           envFrom:
